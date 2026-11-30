@@ -1,6 +1,6 @@
-### Itches scratched:
+## Itches scratched:
 
-#### [Train Free](https://github.com/balaji/TrainFree)
+### [Train Free](https://github.com/balaji/TrainFree)
 A mobile app to journal workouts
 
 <p>
@@ -9,3 +9,12 @@ A mobile app to journal workouts
   </a>
 </p>
 
+### [New Tab Container Picker](https://github.com/balaji/new-tab-container-picker)
+Firefox add-on for advanced container management.
+
+[NB: Containers in Firefox are isolated tab environments that keep cookies, logins, and site data separate from one another]
+<p>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/new-tab-container-picker/">
+    <img src="assets/add-to-firefox.svg" alt="Add to Firefox" height="56" />
+  </a>
+</p>
