@@ -1,4 +1,7 @@
-## Itches scratched:
+## Microblog and Blog
+[https://balaji.dev](https://balaji.dev)
+
+## Itches scratched
 
 ### [Train Free](https://github.com/balaji/TrainFree)
 A fully offline, ad-free, mobile app to journal workouts. Uses built-in LLM models for tips.
