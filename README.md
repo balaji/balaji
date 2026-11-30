@@ -1,7 +1,7 @@
 ## Itches scratched:
 
 ### [Train Free](https://github.com/balaji/TrainFree)
-A mobile app to journal workouts
+A fully offline, ad-free, mobile app to journal workouts. Uses built-in LLM models for tips.
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=dev.balaji.moonrose.trainfree">
